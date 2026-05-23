@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog | Eliora Travel – Hajj & Umrah Guides & Tips Pakistan</title>
+<meta name="description" content="Read expert guides on Hajj & Umrah packages from Pakistan. Tips on visa, hotels, travel planning, and more from Eliora Travel since 1983.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.elioratravel.com/blog.html">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E8C97A;
+  --green-deep: #0D3B2E;
+  --green-mid: #1A5C40;
+  --green-light: #2A7A55;
+  --cream: #FAF6EE;
+  --white: #FFFFFF;
+  --text-dark: #1a1a1a;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:'Lato',sans-serif; background:var(--cream); overflow-x:hidden; }
+
+/* NAV */
+nav {
+  position:fixed; top:0; width:100%; z-index:100;
+  background:rgba(13,59,46,0.97);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(201,168,76,0.25);
+  padding:0 48px;
+  display:flex; align-items:center; justify-content:space-between;
+  height:90px;
+}
+.nav-logo {
+  text-decoration:none;
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+.nav-logo-image img { height:72px; width:auto; object-fit:contain; display:block; }
+.nav-logo-text {
+  font-family:'Cinzel',serif;
+  color:var(--gold);
+  font-size:1.25rem;
+  letter-spacing:0.15em;
+  white-space:nowrap;
+  display:flex; flex-direction:column; justify-content:center;
+}
+.nav-logo-text span {
+  display:block;
+  font-family:'Lato',sans-serif;
+  font-weight:300;
+  font-size:0.58rem;
+  letter-spacing:0.4em;
+  color:var(--gold-light);
+  text-transform:uppercase;
+  margin-top:3px;
+}
+.nav-links { display:flex; gap:32px; list-style:none; }
+.nav-links a {
+  font-family:'Lato',sans-serif;
+  font-weight:300;
+  font-size:0.7rem;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,0.82);
+  text-decoration:none;
+  cursor:pointer;
+  transition:color 0.3s;
+  background:none; border:none; padding:0;
+}
+.nav-links a:hover, .nav-links a.active { color:var(--gold); }
+.nav-cta {
+  border:1px solid var(--gold) !important;
+  color:var(--gold) !important;
+  padding:8px 22px !important;
+  transition:all 0.3s !important;
+}
+.nav-cta:hover { background:var(--gold) !important; color:var(--green-deep) !important; }
+
+/* HAMBURGER */
+.hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:8px; }
+.hamburger span { display:block; width:22px; height:1px; background:var(--gold); transition:all 0.3s; }
+.hamburger.open span:nth-child(1) { transform:translateY(6px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity:0; }
+.hamburger.open span:nth-child(3) { transform:translateY(-6px) rotate(-45deg); }
+.mobile-menu {
+  display:none; position:fixed; top:90px; left:0; right:0;
+  background:rgba(13,59,46,0.99); backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(201,168,76,0.2); z-index:99;
+  flex-direction:column; padding:24px 28px; gap:4px;
+}
+.mobile-menu.open { display:flex; }
+.mobile-menu a {
+  font-family:'Lato',sans-serif; font-weight:300; font-size:0.75rem;
+  letter-spacing:0.25em; text-transform:uppercase;
+  color:rgba(255,255,255,0.82); text-decoration:none;
+  padding:14px 0; border-bottom:1px solid rgba(201,168,76,0.08); transition:color 0.3s;
+}
+.mobile-menu a:hover { color:var(--gold); }
+
+/* BLOG HERO */
+.blog-hero {
+  background:linear-gradient(135deg, var(--green-deep) 0%, var(--green-mid) 60%, var(--green-light) 100%);
+  padding:160px 48px 80px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.blog-hero::before {
+  content:'';
+  position:absolute; inset:0;
+  background:radial-gradient(ellipse at center, rgba(201,168,76,0.08) 0%, transparent 70%);
+}
+.blog-hero-tag {
+  font-family:'Lato',sans-serif; font-weight:300; font-size:0.65rem;
+  letter-spacing:0.4em; text-transform:uppercase;
+  color:var(--gold); display:inline-block; margin-bottom:20px;
+  border:1px solid rgba(201,168,76,0.3); padding:8px 20px;
+}
+.blog-hero h1 {
+  font-family:'Cinzel',serif; font-size:clamp(2rem,5vw,3.2rem);
+  color:var(--white); letter-spacing:0.05em; margin-bottom:16px;
+}
+.blog-hero h1 em { font-family:'Cormorant Garamond',serif; font-style:italic; color:var(--gold); }
+.blog-hero p {
+  font-family:'Lato',sans-serif; font-weight:300; font-size:1rem;
+  color:rgba(255,255,255,0.75); max-width:550px; margin:0 auto;
+  line-height:1.8;
+}
+.gold-rule { display:flex; align-items:center; justify-content:center; gap:12px; margin:24px auto; }
+.grl { width:60px; height:1px; background:linear-gradient(to right, transparent, var(--gold)); }
+.grd { width:6px; height:6px; background:var(--gold); transform:rotate(45deg); }
+
+/* BLOG GRID */
+.blog-section {
+  max-width:1100px; margin:0 auto;
+  padding:80px 40px;
+}
+.blog-section-title {
+  font-family:'Cinzel',serif; font-size:1.5rem; color:var(--green-deep);
+  letter-spacing:0.1em; margin-bottom:8px; text-align:center;
+}
+.blog-grid {
+  display:grid; grid-template-columns:repeat(auto-fill, minmax(320px,1fr));
+  gap:36px; margin-top:50px;
+}
+.blog-card {
+  background:var(--white); border-radius:4px;
+  border:1px solid rgba(201,168,76,0.15);
+  overflow:hidden;
+  transition:transform 0.3s, box-shadow 0.3s;
+  text-decoration:none; display:block;
+}
+.blog-card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 12px 40px rgba(13,59,46,0.12);
+}
+.blog-card-thumb {
+  width:100%; height:200px;
+  background:linear-gradient(135deg, var(--green-deep) 0%, var(--green-mid) 100%);
+  display:flex; align-items:center; justify-content:center;
+  font-size:3.5rem;
+  position:relative; overflow:hidden;
+}
+.blog-card-thumb::after {
+  content:''; position:absolute; inset:0;
+  background:radial-gradient(ellipse at center, rgba(201,168,76,0.1) 0%, transparent 70%);
+}
+.blog-card-body { padding:28px; }
+.blog-card-tag {
+  font-family:'Lato',sans-serif; font-size:0.6rem; font-weight:400;
+  letter-spacing:0.3em; text-transform:uppercase;
+  color:var(--gold); margin-bottom:12px; display:block;
+}
+.blog-card-title {
+  font-family:'Cinzel',serif; font-size:1rem; color:var(--green-deep);
+  line-height:1.5; margin-bottom:12px; letter-spacing:0.03em;
+}
+.blog-card-excerpt {
+  font-family:'Lato',sans-serif; font-size:0.88rem; font-weight:300;
+  color:#555; line-height:1.8; margin-bottom:20px;
+}
+.blog-card-footer {
+  display:flex; align-items:center; justify-content:space-between;
+  border-top:1px solid rgba(201,168,76,0.15); padding-top:16px;
+}
+.blog-card-date { font-size:0.72rem; color:#999; letter-spacing:0.1em; }
+.blog-card-read {
+  font-family:'Lato',sans-serif; font-size:0.68rem; font-weight:400;
+  letter-spacing:0.2em; text-transform:uppercase; color:var(--green-mid);
+  display:flex; align-items:center; gap:6px;
+}
+.blog-card-read::after { content:'→'; }
+
+/* FOOTER */
+footer { background:var(--green-deep); padding:60px 48px 32px; border-top:1px solid rgba(201,168,76,0.12); }
+.footer-inner { max-width:1280px; margin:0 auto; }
+.footer-bottom { border-top:1px solid rgba(201,168,76,0.08); padding-top:24px; display:flex; justify-content:space-between; align-items:center; }
+.footer-bottom p { font-family:'Lato',sans-serif; font-weight:300; font-size:0.65rem; letter-spacing:0.12em; color:rgba(255,255,255,0.7); }
+.footer-bottom a { color:var(--gold); text-decoration:none; font-size:0.65rem; letter-spacing:0.1em; }
+.footer-brand { margin-bottom:32px; }
+.footer-brand p { font-family:'Lato',sans-serif; font-weight:300; font-size:0.82rem; line-height:1.8; color:rgba(255,255,255,0.75); max-width:400px; margin-top:14px; }
+.footer-logo-text { font-family:'Cinzel',serif; color:var(--gold); font-size:1.4rem; letter-spacing:0.2em; }
+.footer-logo-sub { font-family:'Lato',sans-serif; font-weight:300; font-size:0.55rem; letter-spacing:0.4em; color:var(--gold-light); text-transform:uppercase; margin-top:4px; display:block; }
+
+/* WhatsApp */
+@keyframes waPulse { 0%,100%{box-shadow:0 4px 20px rgba(37,211,102,0.4);} 50%{box-shadow:0 4px 30px rgba(37,211,102,0.7),0 0 0 10px rgba(37,211,102,0.08);} }
+.whatsapp-btn { position:fixed; bottom:32px; right:32px; z-index:150; width:58px; height:58px; background:#25D366; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 20px rgba(37,211,102,0.45); cursor:pointer; text-decoration:none; transition:transform 0.3s; animation:waPulse 2.5s ease-in-out infinite; }
+.whatsapp-btn:hover { transform:scale(1.12); }
+.whatsapp-btn svg { width:28px; height:28px; fill:white; }
+
+@media(max-width:768px) {
+  nav { padding:0 20px; }
+  .nav-links { display:none; }
+  .hamburger { display:flex; }
+  .blog-hero { padding:130px 24px 60px; }
+  .blog-section { padding:50px 20px; }
+  .blog-grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-image"><img src="logo.png" alt="Eliora Travel Logo"></div>
+    <div class="nav-logo-text">ELIORA TRAVEL<span>Luxury Hajj & Umrah · Since 1983</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#legacy">Our Legacy</a></li>
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="blog.html" class="active">Blog</a></li>
+    <li><a href="index.html#apply" class="nav-cta">Private Enquiry</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="index.html#legacy">Our Legacy</a>
+  <a href="index.html#services">Services</a>
+  <a href="blog.html">Blog</a>
+  <a href="index.html#apply">Private Enquiry</a>
+</div>
+
+<!-- HERO -->
+<div class="blog-hero">
+  <div class="blog-hero-tag">Eliora Travel · Knowledge Centre</div>
+  <h1>Hajj & Umrah <em>Travel Guides</em></h1>
+  <div class="gold-rule"><div class="grl"></div><div class="grd"></div><div class="grl" style="transform:scaleX(-1)"></div></div>
+  <p>Expert advice, travel tips, and complete guides to help Pakistani pilgrims plan their sacred journey with confidence.</p>
+</div>
+
+<!-- BLOG GRID -->
+<div class="blog-section">
+  <div class="blog-grid">
+
+    <!-- Article 1 -->
+    <a href="article-1.html" class="blog-card">
+      <div class="blog-card-thumb">🕋</div>
+      <div class="blog-card-body">
+        <span class="blog-card-tag">Umrah Guide · 2026</span>
+        <div class="blog-card-title">Best Umrah Packages from Pakistan 2026 – Complete Travel Guide for Families</div>
+        <p class="blog-card-excerpt">Everything you need to know about Umrah packages, visa processing, hotels in Makkah & Madinah, and how to choose the right travel agency in Pakistan.</p>
+        <div class="blog-card-footer">
+          <span class="blog-card-date">May 2026</span>
+          <span class="blog-card-read">Read Guide</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- Article 2 -->
+    <a href="article-2.html" class="blog-card">
+      <div class="blog-card-thumb">🌙</div>
+      <div class="blog-card-body">
+        <span class="blog-card-tag">Hajj Guide · 2026</span>
+        <div class="blog-card-title">Hajj Packages from Pakistan 2026 – What to Expect & How to Prepare</div>
+        <p class="blog-card-excerpt">A complete guide for Pakistani families planning Hajj in 2026. Covers Maktab categories, packing tips, visa requirements, and choosing a trusted Hajj operator.</p>
+        <div class="blog-card-footer">
+          <span class="blog-card-date">May 2026</span>
+          <span class="blog-card-read">Read Guide</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo-text">ELIORA TRAVEL</div>
+      <span class="footer-logo-sub">Luxury Hajj & Umrah · Since 1983</span>
+      <p>Pakistan's trusted Hajj & Umrah travel agency since 1983. Rex Center, Saddar, Karachi. | elioratravelofficial@gmail.com</p>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Eliora Travel. All rights reserved. Est. 1983, Pakistan.</p>
+      <a href="index.html">Back to Home</a>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-btn" href="https://wa.me/923232625980" target="_blank" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.534 5.857L.057 23.882l6.186-1.453A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.369l-.36-.213-3.673.863.927-3.565-.233-.374A9.818 9.818 0 1112 21.818z"/>
+  </svg>
+</a>
+
+<script>
+function toggleMenu() {
+  document.getElementById('hamburger').classList.toggle('open');
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+</script>
+</body>
+</html>
